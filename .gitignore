@@ -1,0 +1,47 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and artifacts
+*.log
+artifacts/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Data files (optional – keep private datasets out of git)
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.feather
+*.db
+
+# Model files
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.onnx
+
+# Reports/outputs
+*.pdf
+*.html
+*.png
+*.jpg
+*.jpeg
